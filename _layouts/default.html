@@ -33,7 +33,19 @@
 
     <nav>
       {% unless site.categories == empty %}
-      <h4>Categories</h4>
+      <h4>Stuff:</h4>
+      <ul>
+      {% for entry in site.data.navigation.stuff %}
+        <li>
+          <a href="{{entry.url}}">{{entry.title}}</a>
+          <p>{{entry.brief}}
+        </li>
+      {% endfor %}
+      </ul>
+      {% endunless %}
+
+      {% unless site.categories == empty %}
+      <h4>Categories:</h4>
       <ul>
       {% assign categories = "qwerty asdf ciccio benza" | split: " " %}
       {% for category in categories %}
