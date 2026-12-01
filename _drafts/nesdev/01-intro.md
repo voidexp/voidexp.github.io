@@ -1,6 +1,7 @@
 ---
 layout: page
 title: From idea to cartridge
+category: NESDev
 ---
 ## Preface
 

@@ -1,24 +1,10 @@
 @font-face {
-    font-family: Roboto;
-    src: url('./fonts/roboto-variable.ttf');
-    font-weight: 250;
+    font-family: Lora;
+    src: url('./fonts/lora.ttf');
+    font-weight: 300;
 }
-
 @font-face {
     font-family: RobotoMono;
     src: url('./fonts/roboto-mono.ttf');
-    font-weight: initial;
-}
-
-@font-face {
-    font-family: NotoSerif;
-    src: url('./fonts/noto-serif-variable.ttf');
     font-weight: 300;
-}
-
-@font-face {
-    font-family: Lora;
-    src: url('./fonts/lora.ttf');
-    font-weight: normal;
-    font-style: normal;
 }

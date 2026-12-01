@@ -15,42 +15,58 @@ strong {
   color: $color-hero;
 }
 
-.about {
-  display: flex;
-  flex-flow: row;
-  width: 100%;
-
-  .bio {
+aside {
+  .about {
     display: flex;
-    flex-flow: column;
-    margin-left: 16px;
+    flex-flow: row;
+    width: 100%;
 
-    h1 {
-      font-size: 20px;
-      margin: 0;
-      margin-bottom: 0;
-      color: $color-hero;
+    .pic {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background-color: $color-hero;
     }
 
-    h2 {
-      margin: 0;
-      font-size: 16px;
-    }
+    .bio {
+      display: flex;
+      flex-flow: column;
+      margin-left: 16px;
 
-    h3 {
-      font-size: 14px;
-      margin: 0;
-      margin-top: 0.5em;
+      h1 {
+        font-size: 20px;
+        margin: 0;
+        margin-bottom: 0;
+        color: $color-hero;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 16px;
+      }
+
+      h3 {
+        font-size: 14px;
+        margin: 0;
+        margin-top: 0.5em;
+      }
     }
   }
+}
 
-  img.pic {
-    width: 96px;
-    height: 96px;
-    border-radius: 50%;
-    background-color: $color-hero;
+nav {
+  h4 {
+    margin-bottom: 0;
   }
 
+  ul {
+    margin: 0;
+    list-style-type: none;
+  }
+
+  li {
+    display: inline-block;
+  }
 }
 
 /*************************/
@@ -68,12 +84,23 @@ strong {
     padding: 0;
   }
 
-  .about {
+  aside {
     position: sticky;
     top: 0;
     width: $sidebar-wide;
     height: 100dvh;
     overflow-y: auto;
+  }
+
+  nav {
+    ul {
+      list-style-type: square;
+      margin: 0 0;
+    }
+
+    li {
+      display: list-item;
+    }
   }
 
   main {
