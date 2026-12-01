@@ -3,4 +3,12 @@ layout: default
 title: Personal page
 brief: An engineer, who tries his best at enjoying life, learning stuff and doing tech.
 ---
+{% if site.posts == empty %}
 <p><em>At the moment there are no posts, come back some time later.</em></p>
+{% else %}
+<ul>
+  {% for page in site.posts %}
+   <li><a href="{{page.url}}">{{ page.title }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
