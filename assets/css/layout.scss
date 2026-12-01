@@ -1,45 +1,82 @@
-nav {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 1.5rem;
-}
+/* Wide (desktop) layout sizes */
+$layout-wide: 1100px;
+$sidebar-wide: 360px;
 
+/*************************/
+/* Basic (mobile) layout */
+/*************************/
 footer {
   margin-top: 1.5rem;
-  display: flex;
-  justify-content: center;
+  display: float;
+  /* justify-content: center; */
+}
+
+strong {
+  color: $color-hero;
 }
 
 .about {
-  img.pic {
-    width: 120px;
-    max-width: 120px;
-    height: auto;
-    float: left;
-    margin-right: 10px;
-    border-radius: 50%;
-    background-color: $color-link;
-  }
-}
+  display: flex;
+  flex-flow: row;
+  width: 100%;
 
-.about::after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-@media (min-width: 768px) {
-  body {
+  .bio {
     display: flex;
-    flex-direction: column;
-    width: 768px;
-    margin-right: auto;
-    margin-left: auto;
+    flex-flow: column;
+    margin-left: 16px;
+
+    h1 {
+      font-size: 20px;
+      margin: 0;
+      margin-bottom: 0;
+      color: $color-hero;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    h3 {
+      font-size: 14px;
+      margin: 0;
+      margin-top: 0.5em;
+    }
   }
 
-  .about > img.pic {
-    max-width: 200px;
-    width: 200px;
-    margin-right: 20px;
+  img.pic {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background-color: $color-hero;
+  }
+
+}
+
+/*************************/
+/* Wide (desktop) layout */
+/*************************/
+@media (min-width: $layout-wide) {
+  body {
+    display: grid;
+    grid-template-columns: $sidebar-wide 1fr;
+    width: $layout-wide;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    grid-gap: 30px;
+    padding: 0;
+  }
+
+  .about {
+    position: sticky;
+    top: 0;
+    width: $sidebar-wide;
+    height: 100dvh;
+    overflow-y: auto;
+  }
+
+  main {
+
   }
 }
