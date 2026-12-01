@@ -1,4 +1,13 @@
-stuff:
+projects:
   - title: Junkyard Space Agency
-    brief: A scrappy-realistic, multiplayer space simulator.
+    brief: a scrappy-realistic, multiplayer space simulator.
     url: https://nullterm.io/jsa.html
+
+categories:
+  - title: Thoughts
+    brief: brain dumps about stuff happening in the (mostly, tech) world.
+    url: /thoughts.html
+
+  - title: NESDev
+    brief: journal of my retro-gamedev adventures with the NES.
+    url: /nesdev.html

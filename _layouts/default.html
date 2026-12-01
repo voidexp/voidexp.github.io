@@ -32,38 +32,30 @@
     </div>
 
     <nav>
-      {% unless site.categories == empty %}
-      <h4>Stuff:</h4>
+      <h4>Games:</h4>
       <ul>
-      {% for entry in site.data.navigation.stuff %}
-        <li>
-          <a href="{{entry.url}}">{{entry.title}}</a>
-          <p>{{entry.brief}}
-        </li>
+      {% for entry in site.data.navigation.projects %}
+        <li><a href="{{entry.url}}">{{entry.title}}↗</a> - {{entry.brief}}</li>
       {% endfor %}
       </ul>
-      {% endunless %}
 
-      {% unless site.categories == empty %}
-      <h4>Categories:</h4>
+      <h4>Blog:</h4>
       <ul>
-      {% assign categories = "qwerty asdf ciccio benza" | split: " " %}
-      {% for category in categories %}
-        <li><a href="/">{{category}}</a></li>
+      {% for entry in site.data.navigation.categories %}
+        <li><a href="{{entry.url}}">{{entry.title}}</a> - {{entry.brief}}</li>
       {% endfor %}
       </ul>
-      {% endunless %}
     </nav>
   </aside>
 
   <main>
+    <h1>{{page.title}}</h1>
     {{ content }}
-
-    <footer>
-        &copy; {{site.time | date: '%Y'}} Ivan Nikolaev
-    </footer>
   </main>
 
+  <footer>
+    &copy; {{site.time | date: '%Y'}} Ivan Nikolaev
+  </footer>
 </body>
 
 </html>

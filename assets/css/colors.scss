@@ -4,3 +4,7 @@ $color-text: #f1ece7;
 $color-hero: #d9897d;
 $color-selection: #0c2233;
 $color-selection-bg: #f6d6bd;
+
+strong {
+  color: $color-hero;
+}
