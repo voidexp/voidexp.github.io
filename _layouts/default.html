@@ -32,19 +32,14 @@
     </div>
 
     <nav>
-      <h4>Games:</h4>
+      {% for section in site.data.navigation %}
+      <h4>{{section.name}}:</h4>
       <ul>
-      {% for entry in site.data.navigation.projects %}
-        <li><a href="{{entry.url}}">{{entry.title}}↗</a> - {{entry.brief}}</li>
-      {% endfor %}
+        {% for entry in section.entries %}
+          <li><a href="{{entry.url}}">{{entry.title}}</a>{% if entry.brief %} - {{entry.brief}} {% endif %}</li>
+        {% endfor %}
       </ul>
-
-      <h4>Blog:</h4>
-      <ul>
-      {% for entry in site.data.navigation.categories %}
-        <li><a href="{{entry.url}}">{{entry.title}}</a> - {{entry.brief}}</li>
       {% endfor %}
-      </ul>
     </nav>
   </aside>
 

@@ -1,13 +1,26 @@
-projects:
-  - title: Junkyard Space Agency
-    brief: a scrappy-realistic, multiplayer space simulator.
-    url: https://nullterm.io/jsa.html
+- name: Games
+  entries:
+    - title: Junkyard Space Agency
+      brief: a scrappy-realistic, multiplayer space simulator.
+      url: https://nullterm.io/jsa.html
 
-categories:
-  - title: Thoughts
-    brief: brain dumps about stuff happening in the (mostly, tech) world.
-    url: /thoughts.html
+- name: Blog
+  entries:
+    - title: Thoughts
+      brief: brain dumps about stuff happening in life.
+      url: /thoughts.html
 
-  - title: NESDev
-    brief: journal of my retro-gamedev adventures with the NES.
-    url: /nesdev.html
+    - title: NESDev
+      brief: journal of my retro-gamedev adventures with the NES.
+      url: /nesdev.html
+
+- name: Links
+  entries:
+    - title: nullterm.io
+      url: https://nullterm.io
+
+    - title: itch.io
+      url: https://itch.io/profile/voidexp
+
+    - title: X
+      url: https://x.com/voidexp
