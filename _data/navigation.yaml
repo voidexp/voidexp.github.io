@@ -1,11 +1,13 @@
 - name: Games
-  comment: stuff I make
+  icon: /assets/icons/game.svg
+  comment: stuff I make for fun
   entries:
     - title: Junkyard Space Agency
       brief: a scrappy-realistic, multiplayer space simulator.
       url: https://nullterm.io/jsa.html
 
 - name: Blog
+  icon: /assets/icons/article.svg
   comment: stuff I write about
   entries:
     - title: Thoughts
@@ -17,7 +19,8 @@
       url: /nesdev.html
 
 - name: Links
-  comment: other stuff
+  icon: /assets/icons/web.svg
+  comment: to other stuff
   entries:
     - title: nullterm.io
       url: https://nullterm.io

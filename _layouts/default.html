@@ -33,7 +33,10 @@
     <nav>
       {% for section in site.data.navigation %}
       <div class="category">
-        <span class="header">{{section.name}}:</span>
+        {% unless section.icon == nil %}
+        <object class="icon" data="{{section.icon}}" type="image/svg+xml"></object>
+        {% endunless %}
+        <span class="header">{{section.name | upcase}}</span>
         <code class="comment">/* {{section.comment}} */</code>
       </div>
       <ul>
