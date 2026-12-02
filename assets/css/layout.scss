@@ -14,15 +14,18 @@ aside {
     flex-flow: row;
     width: 100%;
 
-    a, strong, h3 {
-      color: $color-hero;
+    h2 {
+      color: $color-text;
+      strong {
+        color: $color-link;
+      }
     }
 
     .pic {
       width: 96px;
       height: 96px;
       border-radius: 50%;
-      background-color: $color-hero;
+      background-color: $color-link;
     }
 
     .bio {
