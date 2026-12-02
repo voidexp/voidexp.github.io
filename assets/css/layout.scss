@@ -14,6 +14,10 @@ aside {
     flex-flow: row;
     width: 100%;
 
+    a, strong, h3 {
+      color: $color-hero;
+    }
+
     .pic {
       width: 96px;
       height: 96px;
@@ -30,12 +34,11 @@ aside {
         font-size: 20px;
         margin: 0;
         margin-bottom: 0;
-        color: $color-hero;
       }
 
       h2 {
         margin: 0;
-        font-size: 16px;
+        font-size: 18px;
       }
 
       h3 {
