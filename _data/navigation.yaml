@@ -6,6 +6,10 @@
       brief: a scrappy-realistic, multiplayer space simulator.
       url: https://nullterm.io/jsa.html
 
+    - title: Shoot 'Em Up
+      brief: a homebrew game for the NES.
+      url: https://github.com/voidexp/ShootEmUp
+
 - name: Blog
   icon: /assets/icons/article.svg
   comment: stuff I write about
