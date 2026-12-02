@@ -25,15 +25,17 @@
     <a class="about" href="/">
       <img class="pic" src="/assets/profile.png" alt="An old photo of me" srcset="">
       <div class="bio">
-        <h1>Ivan Nikolaev</h1>
-        <h2>a.k.a <strong>voidexp</strong></h2>
-        <h3>A human, who enjoys making stuff.</h3>
+        <h1>Ivan Nikolaev <span>a.k.a</span> voidexp</h1>
+        <code>/* a human, who enjoys making stuff */</code>
       </div>
     </a>
 
     <nav>
       {% for section in site.data.navigation %}
-      <h4>{{section.name}}:</h4>
+      <div class="category">
+        <span class="header">{{section.name}}</span>
+        <code class="comment">/* {{section.comment}} */</code>
+      </div>
       <ul>
         {% for entry in section.entries %}
           <li><a href="{{entry.url}}">{{entry.title}}</a>{% if entry.brief %} - {{entry.brief}} {% endif %}</li>

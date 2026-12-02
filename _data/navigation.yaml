@@ -1,10 +1,12 @@
 - name: Games
+  comment: stuff I make
   entries:
     - title: Junkyard Space Agency
       brief: a scrappy-realistic, multiplayer space simulator.
       url: https://nullterm.io/jsa.html
 
 - name: Blog
+  comment: stuff I write about
   entries:
     - title: Thoughts
       brief: brain dumps about stuff happening in life.
@@ -15,6 +17,7 @@
       url: /nesdev.html
 
 - name: Links
+  comment: other stuff
   entries:
     - title: nullterm.io
       url: https://nullterm.io
