@@ -1,39 +1,46 @@
-- name: Games
-  icon: /assets/icons/game.svg
-  comment: stuff I make for fun
-  entries:
-    - title: Junkyard Space Agency
-      brief: a scrappy-realistic, multiplayer space simulator.
-      url: https://nullterm.io/jsa.html
-
-    - title: Shoot 'Em Up
-      brief: a homebrew game for the NES.
-      url: https://github.com/voidexp/ShootEmUp
-
 - name: Blog
   icon: /assets/icons/article.svg
-  comment: stuff I write about
   entries:
-    - title: Thoughts
-      brief: brain dumps about stuff happening in life.
-      url: /thoughts.html
+    - title: GameDev
+      brief: devlogs and post-mortems of my projects
+      url: /gamedev.html
 
     - title: NESDev
-      brief: journal of my retro-gamedev adventures with the NES.
+      brief: retro-gamedev adventures with the NES
       url: /nesdev.html
+
+- name: Games
+  icon: /assets/icons/game.svg
+  entries:
+    - title: Junkyard Space Agency
+      brief: scrappy-realistic, multiplayer spacesim
+      url: https://nullterm.io/jsa.html
+      external: true
+
+    - title: Shoot 'Em Up
+      brief: homebrew game for the NES
+      url: https://github.com/voidexp/ShootEmUp
+      external: true
 
 - name: Links
   icon: /assets/icons/web.svg
-  comment: to other stuff
   entries:
     - title: nullterm.io
+      brief: my studio's website
       url: https://nullterm.io
+      external: true
 
     - title: itch.io
+      brief: indie and game-jam stuff
       url: https://itch.io/profile/voidexp
+      external: true
 
     - title: twitch
+      brief: occasionally I stream!
       url: https://www.twitch.tv/voidexp
+      external: true
 
     - title: X
+      brief: I should kill this
       url: https://x.com/voidexp
+      external: true

@@ -37,11 +37,19 @@
         <object class="icon" data="{{section.icon}}" type="image/svg+xml"></object>
         {% endunless %}
         <span class="header">{{section.name | upcase}}</span>
-        <code class="comment">/* {{section.comment}} */</code>
       </div>
       <ul>
         {% for entry in section.entries %}
-          <li><a href="{{entry.url}}">{{entry.title}}</a>{% if entry.brief %} - {{entry.brief}} {% endif %}</li>
+          <li>
+            {% if entry.external %}
+            <a href="{{entry.url}}" target="_blank" rel="noopener noreferrer">{{entry.title}}</a>
+            {% else %}
+            <a href="{{entry.url}}">{{entry.title}}</a>
+            {% endif %}
+            {% unless entry.brief == nil %}
+            <code>/* {{entry.brief}} */</code>
+            {% endunless %}
+          </li>
         {% endfor %}
       </ul>
       {% endfor %}

@@ -78,16 +78,13 @@ nav {
   }
 
   li {
-    display: inline-block;
-    font-size: 0.8em;
-  }
+    a {
+      font-size: 0.8em;
+    }
 
-  li::after {
-    content: ",";
-  }
-
-  li:last-child::after {
-    content: none;
+    code {
+      margin-left: 8px;
+    }
   }
 }
 
@@ -137,14 +134,6 @@ footer {
       display: block;
       margin: 0 0;
       padding-left: 30px;
-    }
-
-    li {
-      display: list-item;
-    }
-
-    li::after {
-      content: none;
     }
   }
 
