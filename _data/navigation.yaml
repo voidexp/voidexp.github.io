@@ -25,17 +25,17 @@
 - name: Links
   icon: /assets/icons/web.svg
   entries:
-    - title: nullterm.io
-      brief: my studio's website
+    - title: Nullterm
+      brief: my studio website
       url: https://nullterm.io
       external: true
 
-    - title: itch.io
-      brief: indie and game-jam stuff
+    - title: Itch
+      brief: my game-jam stuff
       url: https://itch.io/profile/voidexp
       external: true
 
-    - title: twitch
+    - title: Twitch
       brief: occasionally I stream!
       url: https://www.twitch.tv/voidexp
       external: true
