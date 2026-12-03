@@ -2,7 +2,7 @@
   icon: /assets/icons/article.svg
   entries:
     - title: GameDev
-      brief: devlogs and post-mortems of my projects
+      brief: devlogs and post-mortems of my game projects
       url: /gamedev.html
 
     - title: NESDev
