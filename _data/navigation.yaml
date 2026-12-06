@@ -2,7 +2,7 @@
   icon: /assets/icons/article.svg
   entries:
     - title: GameDev
-      brief: devlogs and post-mortems of my game projects
+      brief: devlogs and post-mortems about my game projects
       url: /gamedev.html
 
     - title: NESDev
@@ -18,7 +18,7 @@
       external: true
 
     - title: Shoot 'Em Up
-      brief: homebrew game for the NES
+      brief: homebrew NES game
       url: https://github.com/voidexp/ShootEmUp
       external: true
 
@@ -31,12 +31,12 @@
       external: true
 
     - title: Itch
-      brief: my game-jam stuff
+      brief: my indie corner
       url: https://itch.io/profile/voidexp
       external: true
 
     - title: Twitch
-      brief: occasionally I stream!
+      brief: occasionally I do stream!
       url: https://www.twitch.tv/voidexp
       external: true
 
