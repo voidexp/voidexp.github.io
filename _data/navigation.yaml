@@ -13,12 +13,12 @@
   icon: /assets/icons/game.svg
   entries:
     - title: Junkyard Space Agency
-      brief: scrappy-realistic, multiplayer spacesim
+      brief: a scrappy-realistic, multiplayer spacesim
       url: https://nullterm.io/jsa.html
       external: true
 
     - title: Shoot 'Em Up
-      brief: homebrew NES game
+      brief: a homebrew NES game
       url: https://github.com/voidexp/ShootEmUp
       external: true
 
