@@ -6,9 +6,10 @@ brief: An engineer, who tries his best at enjoying life, learning stuff and doin
 {% if site.posts == empty %}
 <p><em>At the moment there are no posts, come back some time later.</em></p>
 {% else %}
-<ul>
   {% for page in site.posts %}
-   <li><a href="{{page.url}}">{{ page.title }}</a></li>
+  <article class="preview">
+    <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
+    <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
+  </article>
   {% endfor %}
-</ul>
 {% endif %}
