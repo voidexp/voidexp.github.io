@@ -1,7 +1,10 @@
 ---
-layout: page
-title: From idea to cartridge
+layout: post
+title: "NESDev 01: From idea to cartridge"
+thumbnail: /assets/images/thumbnail-preview.png
 category: NESDev
+summary: >
+  Time to pay back my tribute to the console that made me become a game developer - the _Nintendo Entertainment System_. Here begins my NES homebrew journey.
 ---
 ## Preface
 
