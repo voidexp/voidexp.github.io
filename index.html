@@ -8,8 +8,12 @@ brief: An engineer, who tries his best at enjoying life, learning stuff and doin
 {% else %}
   {% for page in site.posts %}
   <article class="preview">
-    <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
-    <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
+    <header>
+      <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
+      <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
+      <time>/* {{ page.date | date_to_string: "ordinal", "US" }} */</time>
+      <detail>{{ page.summary | markdownify }}</detail>
+    </header>
   </article>
   {% endfor %}
 {% endif %}
