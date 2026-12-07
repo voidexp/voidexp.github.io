@@ -44,3 +44,14 @@
       brief: I should kill this
       url: https://x.com/voidexp
       external: true
+
+- name: Contacts
+  icon: /assets/icons/mail.svg
+  entries:
+    - title: Email
+      brief: for getting in touch
+      url: mailto:voidexp@gmail.com
+
+    - title: GPG key
+      brief: for signature validation
+      url: /assets/ivan_nikolaev.asc
