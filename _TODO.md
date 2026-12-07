@@ -6,4 +6,3 @@ TODO
 - [ ] Consulting/work section
 - [ ] AI stance?
 - [ ] Professional email
-- [ ] Buy me a coffee?
