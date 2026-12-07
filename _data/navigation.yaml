@@ -40,11 +40,6 @@
       url: https://www.twitch.tv/voidexp
       external: true
 
-    - title: X
-      brief: I should kill this
-      url: https://x.com/voidexp
-      external: true
-
 - name: Contacts
   icon: /assets/icons/mail.svg
   entries:
