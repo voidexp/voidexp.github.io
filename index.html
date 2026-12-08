@@ -11,7 +11,7 @@ brief: An engineer, who tries his best at enjoying life, learning stuff and doin
     <header>
       <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
       <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
-      <time>/* {{ page.date | date_to_string: "ordinal", "US" }} */</time>
+      <time>/* {{ page.category }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
       <detail>{{ page.summary | markdownify }}</detail>
     </header>
   </article>

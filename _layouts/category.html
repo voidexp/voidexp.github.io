@@ -1,0 +1,13 @@
+---
+layout: default
+show_navigation: true
+---
+<article>
+  <h1>{{ page.category }}</h1>
+  {{ content }}
+  <ol>
+    {% for page in site.categories[page.category] %}
+    <li><a href="{{ page.url }}">{{ page.title }}</a></li>
+    {% endfor %}
+  </ol>
+</article>

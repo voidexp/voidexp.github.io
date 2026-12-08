@@ -34,7 +34,7 @@ show_navigation: true
       </div>
     </a>
 
-    <nav {%unless layout.show_navigation  %}class="hide-on-mobile"{% endunless %}>
+    <nav {% unless layout.show_navigation %}class="hide-on-mobile"{% endunless %}>
       {% for section in site.data.navigation %}
       <div class="category">
         <div class="title">

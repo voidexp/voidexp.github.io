@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "NESDev 01: From idea to cartridge"
+title: "From idea to cartridge"
 thumbnail: /assets/images/thumbnail-preview.png
 category: NESDev
 summary: >
