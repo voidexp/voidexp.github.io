@@ -1,6 +1,5 @@
 TODO
 ---
-- [ ] Blog category pages
 - [ ] Fold nav sections on mobile
 - [ ] RSS feed button
 - [ ] Email subscription

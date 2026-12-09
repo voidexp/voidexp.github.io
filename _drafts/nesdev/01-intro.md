@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From idea to cartridge"
+hexid: $00
 thumbnail: /assets/images/thumbnail-preview.png
 category: NESDev
 summary: >

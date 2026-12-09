@@ -1,13 +1,15 @@
 ---
 layout: default
-show_navigation: true
+show_navigation: false
 ---
-<article>
-  <h1>{{ page.category }}</h1>
+<article class="category">
+  <header>
+    <h1>{{ page.category }}</h1>
+  </header>
   {{ content }}
-  <ol>
+  <ul class="category-list">
     {% for page in site.categories[page.category] %}
-    <li><a href="{{ page.url }}">{{ page.title }}</a></li>
+    <li>{{ page.hexid }} <span>{{ page.date | date_to_string: "ordinal", "US" }} - </span><a href="{{ page.url }}">{{ page.title }}</a></li>
     {% endfor %}
-  </ol>
+  </ul>
 </article>

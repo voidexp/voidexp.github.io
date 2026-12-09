@@ -10,10 +10,10 @@ brief: An engineer, who tries his best at enjoying life, learning stuff and doin
   <article class="preview">
     <header>
       <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
-      <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
-      <time>/* {{ page.category }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
-      <detail>{{ page.summary | markdownify }}</detail>
+      <time>/* {{ page.category }} {{ page.hexid }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
     </header>
+    <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
+    <detail>{{ page.summary | markdownify }}</detail>
   </article>
   {% endfor %}
 {% endif %}
