@@ -3,7 +3,7 @@ layout: post
 title: Are offline game festivals still relevant?
 hexid: $00
 category: GameDev
-image: /assets/images/thumbnail-preview.png
+image: /assets/images/game-on.jpg
 ---
 We showcased _Junkyard Space Agency_ on the _GameOn_ event last October, and I've collected some pictures and thoughts. After the dust settled, the conclusions are somewhat... mixed.
 

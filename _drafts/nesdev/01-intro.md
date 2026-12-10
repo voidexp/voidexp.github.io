@@ -2,11 +2,11 @@
 layout: post
 title: "From idea to cartridge"
 hexid: $00
-image: /assets/images/thumbnail-preview.png
+image: /assets/images/dendy-jr.jpg
 category: NESDev
-summary: >
-  Time to pay back my tribute to the console that made me become a game developer - the _Nintendo Entertainment System_. Here begins my NES homebrew journey.
 ---
+Time to pay back my tribute to the console that made me become a game developer - the _Nintendo Entertainment System_. Here begins my NES homebrew journey.
+
 ## Preface
 
 Ukraine, December 24, 1998. It is my 8th birthday. Finally comes the time for unboxing the presents, and at last, grandma is passing me over this big black box, puzzling me with what could ever be inside. Who would've thought that my life would change forever from the moment I opened it?
