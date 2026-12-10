@@ -2,14 +2,18 @@
 layout: default
 show_navigation: false
 ---
-<article class="category">
-  <header>
-    <h1>{{ page.category }}</h1>
-  </header>
-  {{ content }}
-  <ul class="category-list">
-    {% for page in site.categories[page.category] %}
-    <li>{{ page.hexid }} <span>{{ page.date | date_to_string: "ordinal", "US" }} - </span><a href="{{ page.url }}">{{ page.title }}</a></li>
-    {% endfor %}
-  </ul>
-</article>
+<h1>{{ page.category }}</h1>
+{{ content }}
+{% for page in site.categories[page.category] %}
+  <article class="preview">
+    <header>
+      <a href="{{page.url}}">{{ page.title }}</a>
+      <time>/* {{ page.category }} {{ page.hexid }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
+    </header>
+    <figure><img class="thumbnail" src="{{page.image}}"></figure>
+    <detail>{{ page.excerpt }}</detail>
+  </article>
+{% else %}
+  <p><i>The first post is going to be published soon, just gotta fix the grammar.</i></p>
+  <p><i>Subscribe to the <a href="/feed.xml">feed</a> to get notified when it gets out!</i></p>
+{% endfor %}

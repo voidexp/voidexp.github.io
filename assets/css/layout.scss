@@ -106,7 +106,8 @@ nav.hide-on-mobile {
 
 article {
   header {
-    h1 {
+    a {
+      display: block;
       margin-top: 0;
       padding-top: 0;
       line-height: 1;
@@ -142,7 +143,7 @@ article.preview {
   margin-bottom: 2rem;
 
   header {
-    h1 {
+    a {
       font-size: 1rem;
       margin-bottom: 0;
     }
@@ -176,19 +177,12 @@ article.post {
   }
 }
 
-article.category {
-  header {
+main {
+  h1 {
+    font-size: 1.5rem;
+    margin-top: 0;
     margin-bottom: 1rem;
-
-    h1 {
-      font-size: 1.5rem;
-      margin-bottom: 0;
-    }
-  }
-
-  ul.category-list {
-    padding-left: 0;
-    list-style-type: none;
+    line-height: 1;
   }
 }
 

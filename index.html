@@ -1,19 +1,17 @@
 ---
+title: Ivan Nikolaev | voidexp
 layout: default
-title: Personal page
-brief: An engineer, who tries his best at enjoying life, learning stuff and doing tech.
 ---
-{% if site.posts == empty %}
-<p><em>At the moment there are no posts, come back some time later.</em></p>
+{% for page in site.posts %}
+<article class="preview">
+  <header>
+    <a href="{{page.url}}">{{ page.title }}</a>
+    <time>/* {{ page.category }} {{ page.hexid }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
+  </header>
+  <figure><img class="thumbnail" src="{{page.image}}"></figure>
+  <detail>{{ page.excerpt }}</detail>
+</article>
 {% else %}
-  {% for page in site.posts %}
-  <article class="preview">
-    <header>
-      <h1><a href="{{page.url}}">{{ page.title }}</a></h1>
-      <time>/* {{ page.category }} {{ page.hexid }} | {{ page.date | date_to_string: "ordinal", "US" }} */</time>
-    </header>
-    <figure><img class="thumbnail" src="{{page.thumbnail}}"></figure>
-    <detail>{{ page.summary | markdownify }}</detail>
-  </article>
-  {% endfor %}
-{% endif %}
+  <p><i>The first post is going to be published soon, just gotta fix the grammar.</i></p>
+  <p><i>Subscribe to the <a href="/feed.xml">feed</a> to get notified when it gets out!</i></p>
+{% endfor %}

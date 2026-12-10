@@ -20,6 +20,7 @@
 
 title: voidexp
 author: Ivan Nikolaev
+description: Making, playing, and talking about games and other nerdy stuff.
 timezone: Europe/Vilnius
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://voidexp.me" # the base hostname & protocol for your site, e.g. http://example.com
@@ -27,6 +28,9 @@ source: "./"
 # Build settings
 plugins:
   - jekyll-feed
+
+feed:
+  excerpt_only: true
 
 sass:
   sass_dir: assets/css
