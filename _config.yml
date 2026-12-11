@@ -49,6 +49,7 @@ exclude:
   - gemfiles/
   - Gemfile
   - Gemfile.lock
+  - TODO.md
 #   - node_modules/
 #   - vendor/bundle/
 #   - vendor/cache/
