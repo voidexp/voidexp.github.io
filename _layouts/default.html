@@ -28,38 +28,38 @@ show_navigation: true
 <body>
   <aside>
     <a class="about" href="/">
-      <img class="pic" src="/assets/profile.png" alt="An old photo of me" srcset="">
+      <img class="pic" src="/assets/profile.png" alt="An old photo of mine" srcset="">
       <div class="bio">
-        <h1>Ivan Nikolaev</h1>
-        <h1><span>a.k.a</span> voidexp</h1>
+        <div class="name">Ivan Nikolaev</div>
+        <div class="name"><span>a.k.a</span> voidexp</div>
         <code>/* a human, who enjoys making stuff for other humans */</code>
       </div>
     </a>
 
     <nav {% unless layout.show_navigation %}class="hide-on-mobile"{% endunless %}>
       {% for section in site.data.navigation %}
-      <div class="category">
-        <div class="title">
-          {% unless section.icon == nil %}
-          <object class="icon" data="{{section.icon}}" type="image/svg+xml"></object>
-          {% endunless %}
-          <span class="header">{{section.name | upcase}}</span>
+        <div class="category">
+          <div class="title">
+            {% unless section.icon == nil %}
+              <object class="icon" data="{{section.icon}}" type="image/svg+xml"></object>
+            {% endunless %}
+            <span class="header">{{section.name | upcase}}</span>
+          </div>
+          <ul>
+            {% for entry in section.entries %}
+              <li>
+                {% if entry.external %}
+                  <a href="{{entry.url}}" target="_blank" rel="noopener noreferrer">{{entry.title}}</a>
+                {% else %}
+                  <a href="{{entry.url}}">{{entry.title}}</a>
+                {% endif %}
+                {% unless entry.brief == nil %}
+                  <code>/* {{entry.brief}} */</code>
+                {% endunless %}
+              </li>
+            {% endfor %}
+          </ul>
         </div>
-        <ul>
-          {% for entry in section.entries %}
-            <li>
-              {% if entry.external %}
-              <a href="{{entry.url}}" target="_blank" rel="noopener noreferrer">{{entry.title}}</a>
-              {% else %}
-              <a href="{{entry.url}}">{{entry.title}}</a>
-              {% endif %}
-              {% unless entry.brief == nil %}
-              <code>/* {{entry.brief}} */</code>
-              {% endunless %}
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
       {% endfor %}
       <div class="category">
         <div class="title">
@@ -86,7 +86,7 @@ show_navigation: true
   </aside>
 
   <main>
-  {{ content }}
+    {{ content }}
   </main>
 
   <footer>&copy; {{site.time | date: '%Y'}} Ivan Nikolaev</footer>

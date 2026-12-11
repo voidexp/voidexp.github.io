@@ -20,7 +20,7 @@
 
 title: voidexp
 author: Ivan Nikolaev
-description: Making, playing, and talking about games and other nerdy stuff.
+description: Making, playing, and writing about games and other nerdy stuff.
 timezone: Europe/Vilnius
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://voidexp.me" # the base hostname & protocol for your site, e.g. http://example.com

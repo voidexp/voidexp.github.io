@@ -24,11 +24,11 @@
      borderopacity="0.25"
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
+     inkscape:pagecheckerboard="true"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="29.022674"
-     inkscape:cx="-0.27564655"
-     inkscape:cy="7.1323545"
+     inkscape:cx="5.0305496"
+     inkscape:cy="13.954607"
      inkscape:window-width="2560"
      inkscape:window-height="1371"
      inkscape:window-x="0"
@@ -37,7 +37,7 @@
      inkscape:current-layer="svg14" />
   <g
      id="g14"
-     transform="scale(0.01876462)">
+     transform="matrix(0.01504696,0,0,0.01504696,1.6422927,2.3774515)">
     <path
        d="m 791.109,297.518 -0.878,-0.516 -2.03,-0.619 c 0.817,0.689 1.839,1.089 2.908,1.135 z"
        fill="#0d0c22"
