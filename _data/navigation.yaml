@@ -1,0 +1,47 @@
+- name: Blog
+  icon: /assets/icons/article.svg
+  entries:
+    - title: GameDev
+      brief: devlogs and post-mortems about my game projects
+      url: /gamedev.html
+
+    - title: NESDev
+      brief: retro-gamedev adventures with the NES
+      url: /nesdev.html
+
+- name: Games
+  icon: /assets/icons/game.svg
+  entries:
+    - title: Junkyard Space Agency
+      brief: a scrappy-realistic, multiplayer spacesim
+      url: https://store.steampowered.com/app/3680450/Junkyard_Space_Agency/
+      external: true
+
+- name: Links
+  icon: /assets/icons/web.svg
+  entries:
+    - title: Nullterm
+      brief: my studio website
+      url: https://nullterm.io
+      external: true
+
+    - title: Itch
+      brief: my indie corner
+      url: https://voidexp.itch.io/
+      external: true
+
+    - title: Twitch
+      brief: occasionally I do stream!
+      url: https://www.twitch.tv/voidexp
+      external: true
+
+- name: Contacts
+  icon: /assets/icons/mail.svg
+  entries:
+    - title: Email
+      brief: for getting in touch
+      url: mailto:voidexp@gmail.com
+
+    - title: GPG key
+      brief: my public key
+      url: /assets/ivan_nikolaev.asc
